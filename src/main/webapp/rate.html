@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Booking Feedback</title>
+</head>
+<body>
+
+    <h2>Movie Booking Feedback - Step 2</h2>
+
+    <form action="ReviewServlet" method="post">
+
+        <label>Movie Experience (1-5):</label><br>
+        <input type="number" name="experience" min="1" max="5" required>
+        <br><br>
+
+        <label>Screen Quality (1-5):</label><br>
+        <input type="number" name="screenQuality" min="1" max="5" required>
+        <br><br>
+
+        <label>Booking Service (1-5):</label><br>
+        <input type="number" name="bookingService" min="1" max="5" required>
+        <br><br>
+
+        <input type="submit" value="Submit Feedback">
+
+    </form>
+
+    <hr>
+
+    <footer>
+        Register Number: 721225ITDA39
+    </footer>
+
+</body>
+</html>

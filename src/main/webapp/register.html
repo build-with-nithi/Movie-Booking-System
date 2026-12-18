@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Ticket Booking</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf0f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            width: 420px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px #cccccc;
+        }
+
+        h2 {
+            text-align: center;
+            color: #173f65;
+        }
+
+        label {
+            display: block;
+            margin-top: 14px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-top: 10px;
+        }
+
+        textarea {
+            height: 70px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #174f7a;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0d3555;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Movie Ticket Booking</h2>
+
+    <form action="RegisterServlet" method="post">
+
+        <label>Customer Name:</label>
+        <input type="text" name="customerName"
+               pattern="[A-Za-z ]{2,40}"
+               title="Enter a name using letters only"
+               required>
+
+        <label>Movie Name:</label>
+        <input type="text" name="movieName"
+               pattern="[A-Za-z0-9 .'-]{2,60}"
+               title="Enter a valid movie name"
+               required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Show Time:</label>
+        <select name="showTime" required>
+            <option value="">Select Show Time</option>
+            <option value="10 AM">10 AM</option>
+            <option value="1 PM">1 PM</option>
+            <option value="4 PM">4 PM</option>
+            <option value="7 PM">7 PM</option>
+        </select>
+
+        <label>Seat Type:</label>
+
+        <input type="radio" name="seatType"
+               value="Silver" required> Silver
+
+        <input type="radio" name="seatType"
+               value="Gold"> Gold
+
+        <input type="radio" name="seatType"
+               value="Platinum"> Platinum
+
+        <label>Snacks:</label>
+
+        <input type="checkbox" name="snacks"
+               value="Popcorn"> Popcorn
+
+        <input type="checkbox" name="snacks"
+               value="Coke"> Coke
+
+        <input type="checkbox" name="snacks"
+               value="Nachos"> Nachos
+
+        <input type="checkbox" name="snacks"
+               value="Sandwich"> Sandwich
+
+        <label>Special Requests:</label>
+
+        <textarea name="specialRequests"
+                  placeholder="Enter any special requests..."></textarea>
+
+        <button type="submit">Book Ticket</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
